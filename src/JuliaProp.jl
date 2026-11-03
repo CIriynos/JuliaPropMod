@@ -87,8 +87,8 @@ export tsurf_plot_xy_momentum_spectrum_vector
 export tsurf_plot_xz_momentum_spectrum_vector
 export tsurf_plot_xproj_momentum_spectrum_vector
 export tsurf_get_average_momentum
-# export tsurf_get_average_momentum_parallel
-# export tsurf_get_average_momentum_vector_parallel
+export tsurf_get_average_momentum_parallel
+export tsurf_get_average_momentum_vector_parallel
 export isurf_sh, isurf_rest_part, isurf_sh_vector
 export create_k_space, theta_linspace, phi_linspace
 export fixed_r, fixed_theta, fixed_phi

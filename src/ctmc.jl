@@ -487,13 +487,28 @@ function generate_start_point_uniform_xy_plane(trajs_num, t_num, pv_max, E_data,
     return tid_cc, pv_cc, theta_cc
 end
 
+
 function generate_start_point_uniform_xy_plane_m(
     trajs_num, t_num, pv_max, E_data, Ip, Z, max_m, m;
-    min_threshold = 1e-8
+    min_threshold = 1e-8,
+    avoid_pv_zero::Bool = false
 )
+    max_m >= 1 ||
+        throw(ArgumentError("max_m 必须 >= 1"))
+    1 <= m <= max_m ||
+        throw(ArgumentError("m 必须满足 1 <= m <= max_m"))
+    isfinite(pv_max) && pv_max >= 0 ||
+        throw(ArgumentError("pv_max 必须是非负有限数"))
+    avoid_pv_zero && pv_max == 0 &&
+        throw(ArgumentError("避开 pv=0 时，pv_max 必须 > 0"))
+
     valid_tids = Int64[]
     for tid in 1:t_num
-        E_norm = norm((E_data[1][tid], E_data[2][tid], E_data[3][tid]))
+        E_norm = norm((
+            E_data[1][tid],
+            E_data[2][tid],
+            E_data[3][tid]
+        ))
         if W(E_norm, 0, Ip, Z) > min_threshold
             push!(valid_tids, tid)
         end
@@ -502,28 +517,48 @@ function generate_start_point_uniform_xy_plane_m(
     L = length(valid_tids)
     L == 0 && error("No valid time steps found.")
 
-    # 保留原来的初始化
-    tid_cc   = ones(Int64, trajs_num) .* t_num 
+    tid_cc   = fill(Int64(t_num), trajs_num)
     pv_cc    = zeros(Float64, trajs_num)
     theta_cc = zeros(Float64, trajs_num)
 
     B = div(trajs_num, L)
-    B < 1 && error("trajs_num < length(valid_tids)：有效样本数必然超过 trajs_num，无解。")
+    B < 1 && error(
+        "trajs_num < length(valid_tids)：无法为每个有效时刻分配采样点。"
+    )
 
     N_raw = floor(Int, trajs_num * max_m / L)
     N_cap = max_m * B
-    N_max_odd = N_cap - (iseven(N_cap) ? 1 : 0)
-    N = min(N_raw, N_max_odd)
-    iseven(N) && (N -= 1)
-    N = max(1, N)
+    N = min(N_raw, N_cap)
 
-    H = div(N - 1, 2)
-    delta = H > 0 ? pv_max / H : 0.0
-    pv_list = [k * delta for k in -H:H]     # 含 0，正负对称，长度 N
+    if avoid_pv_zero
+        # 偶数个等距点：零点位于中央两个采样点之间。
+        isodd(N) && (N -= 1)
+        N >= 2 || throw(ArgumentError(
+            "当前采样容量不足，无法生成避开零点的对称网格；" *
+            "请增大 trajs_num 或 max_m。"
+        ))
+
+        # 如 N=6：[-pv_max, -3pv_max/5, -pv_max/5,
+        #           pv_max/5, 3pv_max/5, pv_max]
+        # 使用半整数索引，保证正负成对且不含零。
+        delta = 2 * pv_max / (N - 1)
+        pv_list = [
+            (k - (N + 1) / 2) * delta
+            for k in 1:N
+        ]
+    else
+        # 保留原来的含零奇数网格。
+        iseven(N) && (N -= 1)
+        N = max(1, N)
+
+        H = div(N - 1, 2)
+        delta = H > 0 ? pv_max / H : 0.0
+        pv_list = [k * delta for k in -H:H]
+    end
 
     start = div((m - 1) * N, max_m) + 1
     stop  = div(m * N, max_m)
-    pv_block = (stop >= start) ? pv_list[start:stop] : Float64[]
+    pv_block = stop >= start ? pv_list[start:stop] : Float64[]
     n_pv = length(pv_block)
 
     shorten_len = L * n_pv
@@ -532,11 +567,16 @@ function generate_start_point_uniform_xy_plane_m(
     if n_pv > 0
         tid_cc[1:shorten_len] = repeat(valid_tids; inner = n_pv)
         pv_raw = repeat(pv_block; outer = L)
-        theta_cc[1:shorten_len] = [acos(sign(pv + 1e-5)) + pi/2 for pv in pv_raw]
-        pv_cc[1:shorten_len]    = abs.(pv_raw)
+
+        # 直接按符号编码方向，避免原来的 +1e-5
+        # 将接近零的负动量误判为正动量。
+        theta_cc[1:shorten_len] = [
+            pv < 0 ? 3pi / 2 : pi / 2
+            for pv in pv_raw
+        ]
+        pv_cc[1:shorten_len] = abs.(pv_raw)
     end
 
-    # 长度仍为 trajs_num；额外返回有效长度
     return tid_cc, pv_cc, theta_cc, shorten_len
 end
 

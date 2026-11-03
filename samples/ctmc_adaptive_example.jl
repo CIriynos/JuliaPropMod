@@ -36,6 +36,8 @@ for i = 1:trajs_num
 end
 println("Both trajectories have $t_num samples at t[k]=(k-1)*Δt.")
 
+println()
+
 # In laser samples, keep create_ctmc_rt / update_start_point as before and replace
 # only ctmc_mainloop with ctmc_adaptive_mainloop, passing 0.0 as the threshold.
 # Optional: use the actual laser functions at substeps rather than interpolating:

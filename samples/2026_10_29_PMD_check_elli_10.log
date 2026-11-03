@@ -1,0 +1,419 @@
+  Activating project at `~/JuliaProp_github/JuliaProp`
+[ITP]: 10000.500151030976
+[ITP]: 3.0490838964780664e-8
+[ITP]: 7.575335692067142e-9
+[ITP]: 3.4694456196859846e-9
+[ITP]: 1.8570955884200657e-9
+[ITP]: 1.0713310238941176e-9
+[ITP]: 6.458276136100949e-10
+[ITP]: 4.006860399030643e-10
+[ITP]: 2.5365287648071444e-10
+[ITP]: 1.6296242133506667e-10
+[ITP]: 1.0587897225633469e-10
+[ITP]: 6.939504526570772e-11
+[ITP]: 4.580114065788621e-11
+[ITP]: 3.0399682771076186e-11
+[ITP]: 2.0271118117420883e-11
+[ITP]: 1.3568923762363738e-11
+[ITP]: 9.113709786845448e-12
+[ITP]: 6.13620265710324e-12
+[ITP]: 4.1419090379690715e-12
+[ITP]: 2.801314735734195e-12
+[ITP]: 1.8987034167139427e-12
+[ITP]: 1.287081552447944e-12
+[ITP]: 8.751888103120109e-13
+[ITP]: 5.950795411990839e-13
+[ITP]: 4.0445424787094453e-13
+[ITP]: 2.7711166694643907e-13
+[ITP]: 1.8840484727888906e-13
+[ITP]: 1.284528039491306e-13
+[ITP]: 8.759659664292485e-14
+[ITP]: 6.161737786669619e-14
+[ITP]: 3.9968028886505635e-14
+[ITP]: 2.6645352591003757e-14
+[ITP]: 2.0872192862952943e-14
+[ITP]: 1.3433698597964394e-14
+[ITP]: 8.215650382226158e-15
+[ITP]: 6.661338147750939e-15
+[ITP]: 4.218847493575595e-15
+[ITP]: 2.220446049250313e-15
+[ITP]: 1.7763568394002505e-15
+[ITP]: 1.2212453270876722e-15
+[ITP]: 1.6653345369377348e-15
+[ITP]: 4.440892098500626e-16
+[ITP]: 1.1102230246251565e-16
+[ITP]: 5.551115123125783e-16
+[ITP]: 1.1102230246251565e-15
+[ITP]: 1.1102230246251565e-16
+[ITP]: 1.1102230246251565e-16
+[ITP]: 1.1102230246251565e-16
+[ITP]: 9.992007221626409e-16
+[ITP]: 5.551115123125783e-16
+[ITP]: 0.0
+[TDSE] Start TDSE-SH for elliptical polarized laser. It may cost a plenty of time.
+[TDSE] Running TDSE-SH-elliptical. step 0, energy = -0.5001510772159684
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 200, energy = -0.5001510772157254
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 400, energy = -0.5001510772154816
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 600, energy = -0.5001510772152344
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 800, energy = -0.50015107721499
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 1000, energy = -0.500151077214744
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 1200, energy = -0.500151077214499
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 1400, energy = -0.500151077214254
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 1600, energy = -0.5001510772140101
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 1800, energy = -0.5001510772137648
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 2000, energy = -0.5001510772135199
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 2200, energy = -0.5001510772132751
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 2400, energy = -0.5001510772130306
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 2600, energy = -0.5001510772127873
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 2800, energy = -0.5001510772125418
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 3000, energy = -0.5001510772122965
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 3200, energy = -0.5001510772120514
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 3400, energy = -0.5001510772118072
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 3600, energy = -0.5001510772115634
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 3800, energy = -0.5001510772113164
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 4000, energy = -0.5001510772110729
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 4200, energy = -0.5001510772108275
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 4400, energy = -0.5001510772105822
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 4600, energy = -0.5001510772103387
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 4800, energy = -0.5001510772100944
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 5000, energy = -0.5001510772098484
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 5200, energy = -0.500151077209602
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 5400, energy = -0.500151077209358
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 5600, energy = -0.5001510772091119
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 5800, energy = -0.5001510772088654
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 6000, energy = -0.5001510772086232
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 6200, energy = -0.5001510772083775
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 6400, energy = -0.5001510772081322
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 6600, energy = -0.5001510772078845
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 6800, energy = -0.5001510772076401
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 7000, energy = -0.5001510772073965
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 7200, energy = -0.5001510772071505
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 7400, energy = -0.5001510772069064
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 7600, energy = -0.500151077206661
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 7800, energy = -0.5001510772064174
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 8000, energy = -0.5001510772061726
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 8200, energy = -0.5001510772059279
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 8400, energy = -0.5001510772056827
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 8600, energy = -0.5001510772054385
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 8800, energy = -0.5001510772051924
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 9000, energy = -0.5001510772049473
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 9200, energy = -0.5001510772047015
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 9400, energy = -0.5001510772044973
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 9600, energy = -0.5001510771809243
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 9800, energy = -0.5001510765756471
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 10000, energy = -0.500151070953703
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 10200, energy = -0.5001510409535046
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 10400, energy = -0.5001509275217485
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 10600, energy = -0.5001505895937572
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 10800, energy = -0.5001497440041677
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 11000, energy = -0.500147895051675
+  |->  par_lens = 2, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 11200, energy = -0.5001442792461877
+  |->  par_lens = 3, 2, 2
+[TDSE] Running TDSE-SH-elliptical. step 11400, energy = -0.5000674187432363
+  |->  par_lens = 4, 3, 3
+[TDSE] Running TDSE-SH-elliptical. step 11600, energy = -0.4992348878952291
+  |->  par_lens = 5, 5, 6
+[TDSE] Running TDSE-SH-elliptical. step 11800, energy = -0.49508630992189856
+  |->  par_lens = 8, 8, 8
+[TDSE] Running TDSE-SH-elliptical. step 12000, energy = -0.47949310119692296
+  |->  par_lens = 13, 13, 14
+[TDSE] Running TDSE-SH-elliptical. step 12200, energy = -0.4353052924245184
+  |->  par_lens = 23, 22, 22
+[TDSE] Running TDSE-SH-elliptical. step 12400, energy = -0.35043428940917726
+  |->  par_lens = 39, 38, 40
+[TDSE] Running TDSE-SH-elliptical. step 12600, energy = -0.24635758613428052
+  |->  par_lens = 67, 68, 69
+[TDSE] Running TDSE-SH-elliptical. step 12800, energy = -0.17310677872205887
+  |->  par_lens = 110, 109, 114
+[TDSE] Running TDSE-SH-elliptical. step 13000, energy = -0.15428291138770697
+  |->  par_lens = 165, 164, 163
+[TDSE] Running TDSE-SH-elliptical. step 13200, energy = -0.15871930653344946
+  |->  par_lens = 217, 217, 215
+[TDSE] Running TDSE-SH-elliptical. step 13400, energy = -0.15159899573834076
+  |->  par_lens = 246, 253, 249
+[TDSE] Running TDSE-SH-elliptical. step 13600, energy = -0.15242899158477186
+  |->  par_lens = 270, 268, 271
+[TDSE] Running TDSE-SH-elliptical. step 13800, energy = -0.2041282702771155
+  |->  par_lens = 279, 274, 275
+[TDSE] Running TDSE-SH-elliptical. step 14000, energy = -0.3045254795183989
+  |->  par_lens = 282, 282, 281
+[TDSE] Running TDSE-SH-elliptical. step 14200, energy = -0.4068045275861113
+  |->  par_lens = 288, 283, 287
+[TDSE] Running TDSE-SH-elliptical. step 14400, energy = -0.46958879547675536
+  |->  par_lens = 288, 286, 287
+[TDSE] Running TDSE-SH-elliptical. step 14600, energy = -0.49371981206202525
+  |->  par_lens = 288, 286, 289
+[TDSE] Running TDSE-SH-elliptical. step 14800, energy = -0.4989140466368298
+  |->  par_lens = 288, 285, 287
+[TDSE] Running TDSE-SH-elliptical. step 15000, energy = -0.4989601704121328
+  |->  par_lens = 289, 282, 290
+[TDSE] Running TDSE-SH-elliptical. step 15200, energy = -0.4986118247716688
+  |->  par_lens = 288, 281, 289
+[TDSE] Running TDSE-SH-elliptical. step 15400, energy = -0.49862868984589775
+  |->  par_lens = 288, 279, 285
+[TDSE] Running TDSE-SH-elliptical. step 15600, energy = -0.49870508444206146
+  |->  par_lens = 285, 279, 285
+[TDSE] Running TDSE-SH-elliptical. step 15800, energy = -0.49879933076550725
+  |->  par_lens = 285, 278, 283
+[TDSE] Running TDSE-SH-elliptical. step 16000, energy = -0.49889582337184196
+  |->  par_lens = 285, 278, 283
+[TDSE] Running TDSE-SH-elliptical. step 16200, energy = -0.4989913524408755
+  |->  par_lens = 283, 275, 283
+[TDSE] Running TDSE-SH-elliptical. step 16400, energy = -0.49908367851744423
+  |->  par_lens = 280, 277, 283
+[TDSE] Running TDSE-SH-elliptical. step 16600, energy = -0.4991655717270802
+  |->  par_lens = 280, 277, 282
+[TDSE] Running TDSE-SH-elliptical. step 16800, energy = -0.49924003727018673
+  |->  par_lens = 279, 277, 284
+[TDSE] Running TDSE-SH-elliptical. step 17000, energy = -0.4992983536111146
+  |->  par_lens = 279, 276, 284
+[TDSE] Running TDSE-SH-elliptical. step 17200, energy = -0.49934662848524475
+  |->  par_lens = 279, 276, 284
+[TDSE] Running TDSE-SH-elliptical. step 17400, energy = -0.4993843826944339
+  |->  par_lens = 279, 276, 284
+[TDSE] Running TDSE-SH-elliptical. step 17600, energy = -0.4994097167260913
+  |->  par_lens = 279, 276, 284
+[TDSE] Running TDSE-SH-elliptical. step 17800, energy = -0.49942849378031384
+  |->  par_lens = 279, 276, 284
+[TDSE] Running TDSE-SH-elliptical. step 18000, energy = -0.4994402650340795
+  |->  par_lens = 279, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 18200, energy = -0.4994476669227112
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 18400, energy = -0.49945169809013024
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 18600, energy = -0.4994537109681648
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 18800, energy = -0.49945490276195087
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 19000, energy = -0.49945521132280424
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 19200, energy = -0.4994553679099033
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 19400, energy = -0.49945541981060887
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 19600, energy = -0.499455422001931
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 19800, energy = -0.4994554243174563
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 20000, energy = -0.49945542412781724
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 20200, energy = -0.499455424152599
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 20400, energy = -0.4994554241525415
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 20600, energy = -0.4994554241525013
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 20800, energy = -0.49945542415246413
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 21000, energy = -0.499455424152429
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 21200, energy = -0.4994554241523854
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 21400, energy = -0.4994554241523505
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 21600, energy = -0.49945542415231253
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 21800, energy = -0.49945542415227595
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 22000, energy = -0.4994554241522402
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 22200, energy = -0.4994554241522004
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 22400, energy = -0.49945542415216726
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 22600, energy = -0.4994554241521273
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 22800, energy = -0.4994554241520913
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 23000, energy = -0.4994554241520561
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 23200, energy = -0.49945542415201727
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 23400, energy = -0.4994554241519823
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 23600, energy = -0.4994554241519448
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 23800, energy = -0.49945542415190614
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 24000, energy = -0.49945542415186955
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 24200, energy = -0.4994554241518295
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 24400, energy = -0.49945542415179506
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 24600, energy = -0.4994554241517531
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 24800, energy = -0.4994554241517182
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 25000, energy = -0.4994554241516794
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 25200, energy = -0.4994554241516396
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 25400, energy = -0.49945542415160243
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 25600, energy = -0.4994554241515609
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 25800, energy = -0.4994554241515242
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 26000, energy = -0.4994554241514855
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 26200, energy = -0.49945542415144617
+  |->  par_lens = 278, 275, 284
+[TDSE] Running TDSE-SH-elliptical. step 26400, energy = -0.49945542415140937
+  |->  par_lens = 278, 275, 284
+[i-SURFF] i = 1, k = 0.01
+[i-SURFF] i = 2, k = 0.02
+[i-SURFF] i = 3, k = 0.03
+[i-SURFF] i = 4, k = 0.04
+[i-SURFF] i = 5, k = 0.05
+[i-SURFF] i = 6, k = 0.06
+[i-SURFF] i = 7, k = 0.07
+[i-SURFF] i = 8, k = 0.08
+[i-SURFF] i = 9, k = 0.09
+[i-SURFF] i = 10, k = 0.1
+[i-SURFF] i = 11, k = 0.11
+[i-SURFF] i = 12, k = 0.12
+[i-SURFF] i = 13, k = 0.13
+[i-SURFF] i = 14, k = 0.14
+[i-SURFF] i = 15, k = 0.15
+[i-SURFF] i = 16, k = 0.16
+[i-SURFF] i = 17, k = 0.17
+[i-SURFF] i = 18, k = 0.18
+[i-SURFF] i = 19, k = 0.19
+[i-SURFF] i = 20, k = 0.2
+[i-SURFF] i = 21, k = 0.21
+[i-SURFF] i = 22, k = 0.22
+[i-SURFF] i = 23, k = 0.23
+[i-SURFF] i = 24, k = 0.24
+[i-SURFF] i = 25, k = 0.25
+[i-SURFF] i = 26, k = 0.26
+[i-SURFF] i = 27, k = 0.27
+[i-SURFF] i = 28, k = 0.28
+[i-SURFF] i = 29, k = 0.29
+[i-SURFF] i = 30, k = 0.3
+[i-SURFF] i = 31, k = 0.31
+[i-SURFF] i = 32, k = 0.32
+[i-SURFF] i = 33, k = 0.33
+[i-SURFF] i = 34, k = 0.34
+[i-SURFF] i = 35, k = 0.35
+[i-SURFF] i = 36, k = 0.36
+[i-SURFF] i = 37, k = 0.37
+[i-SURFF] i = 38, k = 0.38
+[i-SURFF] i = 39, k = 0.39
+[i-SURFF] i = 40, k = 0.4
+[i-SURFF] i = 41, k = 0.41
+[i-SURFF] i = 42, k = 0.42
+[i-SURFF] i = 43, k = 0.43
+[i-SURFF] i = 44, k = 0.44
+[i-SURFF] i = 45, k = 0.45
+[i-SURFF] i = 46, k = 0.46
+[i-SURFF] i = 47, k = 0.47
+[i-SURFF] i = 48, k = 0.48
+[i-SURFF] i = 49, k = 0.49
+[i-SURFF] i = 50, k = 0.5
+[i-SURFF] i = 51, k = 0.51
+[i-SURFF] i = 52, k = 0.52
+[i-SURFF] i = 53, k = 0.53
+[i-SURFF] i = 54, k = 0.54
+[i-SURFF] i = 55, k = 0.55
+[i-SURFF] i = 56, k = 0.56
+[i-SURFF] i = 57, k = 0.57
+[i-SURFF] i = 58, k = 0.58
+[i-SURFF] i = 59, k = 0.59
+[i-SURFF] i = 60, k = 0.6
+[i-SURFF] i = 61, k = 0.61
+[i-SURFF] i = 62, k = 0.62
+[i-SURFF] i = 63, k = 0.63
+[i-SURFF] i = 64, k = 0.64
+[i-SURFF] i = 65, k = 0.65
+[i-SURFF] i = 66, k = 0.66
+[i-SURFF] i = 67, k = 0.67
+[i-SURFF] i = 68, k = 0.68
+[i-SURFF] i = 69, k = 0.69
+[i-SURFF] i = 70, k = 0.7
+[i-SURFF] i = 71, k = 0.71
+[i-SURFF] i = 72, k = 0.72
+[i-SURFF] i = 73, k = 0.73
+[i-SURFF] i = 74, k = 0.74
+[i-SURFF] i = 75, k = 0.75
+[i-SURFF] i = 76, k = 0.76
+[i-SURFF] i = 77, k = 0.77
+[i-SURFF] i = 78, k = 0.78
+[i-SURFF] i = 79, k = 0.79
+[i-SURFF] i = 80, k = 0.8
+[i-SURFF] i = 81, k = 0.81
+[i-SURFF] i = 82, k = 0.82
+[i-SURFF] i = 83, k = 0.83
+[i-SURFF] i = 84, k = 0.84
+[i-SURFF] i = 85, k = 0.85
+[i-SURFF] i = 86, k = 0.86
+[i-SURFF] i = 87, k = 0.87
+[i-SURFF] i = 88, k = 0.88
+[i-SURFF] i = 89, k = 0.89
+[i-SURFF] i = 90, k = 0.9
+[i-SURFF] i = 91, k = 0.91
+[i-SURFF] i = 92, k = 0.92
+[i-SURFF] i = 93, k = 0.93
+[i-SURFF] i = 94, k = 0.94
+[i-SURFF] i = 95, k = 0.95
+[i-SURFF] i = 96, k = 0.96
+[i-SURFF] i = 97, k = 0.97
+[i-SURFF] i = 98, k = 0.98
+[i-SURFF] i = 99, k = 0.99
+[i-SURFF] i = 100, k = 1.0

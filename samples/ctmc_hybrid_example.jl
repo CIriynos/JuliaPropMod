@@ -30,3 +30,19 @@ end
 # Existing add_to_pmd/add_to_hhg calls can consume rt and traj_filter_flag.
 # switch_radius controls numerical integration. The positional 0.0 disables
 # distance-based trajectory filtering, so accurate close returns are retained.
+
+
+# plot abnormal curves
+id = 1
+stp = tid_cc[id]
+asym_filter_flag[id]
+traj_filter_flag[id]
+curve_display_limit = 20
+fig_traj_curve_2d = plot(rt.traj_data[4][id][stp + 1:end], rt.traj_data[5][id][stp + 1:end], xlimits=(-curve_display_limit, curve_display_limit), ylimits=(-curve_display_limit, curve_display_limit), aspect_ratio = :equal)
+scatter!(fig_traj_curve_2d, [0], [0], markersize=2, markerstrokewidth=0)
+plot!(fig_traj_curve_2d, filter_threshold .* sin.(0:0.01:2pi), filter_threshold .* cos.(0:0.01:2pi), linestyle=:dashdot)
+plot(ts[tid_cc[id]: t_num], rt.traj_data[4][id][tid_cc[id]: t_num], ylimits=(-curve_display_limit, curve_display_limit))
+plot(ts[tid_cc[id]: t_num], rt.traj_data[5][id][tid_cc[id]: t_num], ylimits=(-curve_display_limit, curve_display_limit))
+plot(rt.traj_data[1][id][stp + 1:end],)
+plot(rt.traj_data[2][id][stp + 1:end],)
+fig_traj_curve_2d

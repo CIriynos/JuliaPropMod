@@ -841,51 +841,51 @@ function tsurf_plot_xproj_momentum_spectrum_vector(a_tsurff_vec, k_space::tsurf_
 end
 
 
-# function tsurf_get_average_momentum_vector_parallel_single(a_tsurff_vec, k_space::tsurf_k_space_t, k_col_id_list, k_min)
-#     expected_kx = 0.0
-#     expected_ky = 0.0
-#     expected_kz = 0.0
-#     P_sum = 0.0
-#     for p in k_col_id_list
-#         k_vec = k_space.k_collection[p]
-#         kr, _, _ = xyz_to_sphere(k_vec...)
-#         if kr < k_min
-#             continue
-#         end
-#         P_sum += norm(a_tsurff_vec[p]) ^ 2
-#         expected_kx += norm(a_tsurff_vec[p]) ^ 2 * k_vec[1]
-#         expected_ky += norm(a_tsurff_vec[p]) ^ 2 * k_vec[2]
-#         expected_kz += norm(a_tsurff_vec[p]) ^ 2 * k_vec[3]
-#     end
-#     return (expected_kx, expected_ky, expected_kz, P_sum)
-# end
+function tsurf_get_average_momentum_vector_parallel_single(a_tsurff_vec, k_space::tsurf_k_space_t, k_col_id_list, k_min)
+    expected_kx = 0.0
+    expected_ky = 0.0
+    expected_kz = 0.0
+    P_sum = 0.0
+    for p in k_col_id_list
+        k_vec = k_space.k_collection[p]
+        kr, _, _ = xyz_to_sphere(k_vec...)
+        if kr < k_min
+            continue
+        end
+        P_sum += norm(a_tsurff_vec[p]) ^ 2
+        expected_kx += norm(a_tsurff_vec[p]) ^ 2 * k_vec[1]
+        expected_ky += norm(a_tsurff_vec[p]) ^ 2 * k_vec[2]
+        expected_kz += norm(a_tsurff_vec[p]) ^ 2 * k_vec[3]
+    end
+    return (expected_kx, expected_ky, expected_kz, P_sum)
+end
 
 
-# function tsurf_get_average_momentum_vector_parallel(a_tsurff_vec, k_space::tsurf_k_space_t; k_min::Float64 = 0.0)
-#     expected_kx = 0.0
-#     expected_ky = 0.0
-#     expected_kz = 0.0
-#     P_sum = 0.0
+function tsurf_get_average_momentum_vector_parallel(a_tsurff_vec, k_space::tsurf_k_space_t; k_min::Float64 = 0.0)
+    expected_kx = 0.0
+    expected_ky = 0.0
+    expected_kz = 0.0
+    P_sum = 0.0
     
-#     k_col_id_list = eachindex(k_space.k_collection)
-#     k_col_chunks = Iterators.partition(k_col_id_list, length(k_col_id_list) ÷ Threads.nthreads())
-#     tasks = map(k_col_chunks) do chunk
-#         Threads.@spawn tsurf_get_average_momentum_vector_parallel_single(a_tsurff_vec, k_space, chunk, k_min)
-#     end
-#     chunk_results = fetch.(tasks)
+    k_col_id_list = eachindex(k_space.k_collection)
+    k_col_chunks = Iterators.partition(k_col_id_list, length(k_col_id_list) ÷ Threads.nthreads())
+    tasks = map(k_col_chunks) do chunk
+        Threads.@spawn tsurf_get_average_momentum_vector_parallel_single(a_tsurff_vec, k_space, chunk, k_min)
+    end
+    chunk_results = fetch.(tasks)
     
-#     for res in chunk_results
-#         expected_kx += res[1]
-#         expected_ky += res[2]
-#         expected_kz += res[3]
-#         P_sum += res[4]
-#     end
+    for res in chunk_results
+        expected_kx += res[1]
+        expected_ky += res[2]
+        expected_kz += res[3]
+        P_sum += res[4]
+    end
 
-#     expected_kx /= P_sum
-#     expected_ky /= P_sum
-#     expected_kz /= P_sum
-#     return expected_kx, expected_ky, expected_kz
-# end
+    expected_kx /= P_sum
+    expected_ky /= P_sum
+    expected_kz /= P_sum
+    return expected_kx, expected_ky, expected_kz
+end
 
 
 # function plot_line_order(arr, k_space::tsurf_k_space_t)
